@@ -4,6 +4,8 @@ import os
 import subprocess
 import glob
 
+import utils.transport
+import utils.session
 def main():
     print("Running benchmarks...")
     # This runs the criterion benchmarks and emits JSON to the target dir
